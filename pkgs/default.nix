@@ -20,12 +20,12 @@ let
       sha256 = "0aghic2mxljbwir35rvgbz3s0zwys4844svjnmlpad2l8viwvabf";
     };
     youtube-embed-plus = {
-      version = "14.2.6";
-      sha256 = "0715ma73m6wv2g7v3ny2v0zkzign9rrmn0fg6bw23m4lizw3sfcw";
+      version = "14.2.7";
+      sha256 = "1cdvix5nbqc16rha0jkvml2qm5zgk148vqxfm2mq6njlj11qk2cs";
     };
     wpdatatables = {
-      version = "6.5.1.3";
-      sha256 = "1drnss9l8pvq36g5a0x03w4qg89cxgmg394yjmhigmygf6syw87m";
+      version = "7.0";
+      sha256 = "1sx2264jiabs4n8jc17mff890nym5jim9k7nn5h9n410frgpkpqk";
     };
   };
   mkPlugin =
