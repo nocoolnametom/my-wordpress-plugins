@@ -24,8 +24,8 @@ let
       sha256 = "1cdvix5nbqc16rha0jkvml2qm5zgk148vqxfm2mq6njlj11qk2cs";
     };
     wpdatatables = {
-      version = "7.0";
-      sha256 = "1sx2264jiabs4n8jc17mff890nym5jim9k7nn5h9n410frgpkpqk";
+      version = "7.5.2.2";
+      sha256 = "07ifw06xlfqba76a2bvrw64h9q6i3mk6k0x3kgcf6rq4i53f9avx";
     };
   };
   mkPlugin =
